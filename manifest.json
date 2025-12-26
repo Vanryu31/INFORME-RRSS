@@ -1,0 +1,23 @@
+
+{
+  "short_name": "Publichasqui",
+  "name": "Publichasqui Inform AI",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1152/1152912.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1152/1152912.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#020617",
+  "background_color": "#020617",
+  "orientation": "any",
+  "description": "Herramienta avanzada de informes de redes sociales impulsada por IA."
+}
